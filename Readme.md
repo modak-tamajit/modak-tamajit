@@ -1,13 +1,11 @@
+<!-- profile-clock:start -->
 <p><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="./assets/kolkata-night-mobile.gif">
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/kolkata-night-mobile.jpg">
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/kolkata-night.gif">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/kolkata-night.jpg">
-  <source media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="./assets/kolkata-mobile.gif">
-  <source media="(max-width: 600px)" srcset="./assets/kolkata-mobile.jpg">
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/kolkata.gif">
-  <img src="./assets/kolkata.jpg" width="100%" alt="Tamajit Modak">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="./assets/kolkata-night-mobile.gif">
+  <source media="(max-width: 600px)" srcset="./assets/kolkata-night-mobile.jpg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/kolkata-night.gif">
+  <img src="./assets/kolkata-night.jpg" width="100%" alt="Tamajit Modak">
 </picture></p>
+<!-- profile-clock:end -->
 
 I’m **Tamajit Modak**, a software developer, **GitHub Campus Expert** and BCA (Hons.) student at **Parul University in Vadodara**.
 

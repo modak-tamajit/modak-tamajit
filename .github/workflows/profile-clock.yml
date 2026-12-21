@@ -1,0 +1,39 @@
+name: Kolkata profile clock
+
+on:
+  schedule:
+    # UTC. 06:00 and 18:00 in Kolkata, with a second check 17 minutes later.
+    - cron: '30,47 0,12 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '[Rr][Ee][Aa][Dd][Mm][Ee].[Mm][Dd]'
+      - 'assets/kolkata*'
+      - '.github/scripts/profile-clock.mjs'
+      - '.github/workflows/profile-clock.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: profile-clock
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Match the header to the current time in Kolkata
+        shell: bash
+        run: |
+          profile="$(node .github/scripts/profile-clock.mjs)"
+          if git diff --quiet -- "$profile"; then
+            echo "The header is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Switch the Kolkata profile header" -- "$profile"
+          git push
