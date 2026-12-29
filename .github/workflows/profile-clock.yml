@@ -4,6 +4,8 @@ on:
   schedule:
     # UTC. 06:00 and 18:00 in Kolkata, with a second check 17 minutes later.
     - cron: '30,47 0,12 * * *'
+    # Recover from delayed or dropped transition runs.
+    - cron: '17 * * * *'
   workflow_dispatch:
   push:
     paths:
