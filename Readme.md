@@ -32,7 +32,7 @@ I build systems software and accessible mobile apps, then share what I learn thr
 
 **[ForgeOS](https://github.com/modak-tamajit/ForgeOS)** · I built a terminal environment from scratch in C11, including its shell, memory allocator and multithreaded HTTP server.
 
-**[EchoNav](https://github.com/manav-Mnv/EchoNav)** · I co-developed this Android app in Kotlin. It detects objects offline and uses speech and vibration to alert blind and low-vision users to what’s nearby.
+**[EchoNav](https://github.com/manav-Mnv/EchoNav)** · I developed this Android app in Kotlin. It detects objects offline and uses speech and vibration to alert blind and low-vision users to what’s nearby.
 
 **[Extracta](https://github.com/modak-tamajit/Extracta)** · My SwiftUI app turns screenshots into tasks, reminders and notes. Text recognition runs on the device, and users can review uncertain results.
 
